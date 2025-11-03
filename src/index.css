@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  @apply h-full bg-slate-950 text-white font-sans;
+}
+
+#root {
+  @apply h-full;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+a {
+  @apply text-primary-300;
+}
